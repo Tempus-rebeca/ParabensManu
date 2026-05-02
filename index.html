@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PARABÉNS!🎓</title>
+
+  <style>
+    html {
+  scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      overflow-y: auto;
+    }
+
+    /* .screen {
+      display: none;
+      width: 100vw;
+      height: 100vh;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      flex-direction: column;
+
+    } */
+
+    .screen {
+      display: none;
+      width: 100%;
+      min-height: 100vh; /* ocupa pelo menos a tela */
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      flex-direction: column;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .active {
+      display: flex;
+    }
+
+    .card {
+    animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Tela 1 */
+    #home {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+    }
+
+    #home h1 {
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      font-size: 80px;
+      cursor: pointer;
+      background: white;
+      border-radius: 50%;
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.1);
+    }
+
+    /* Tela 2 */
+    #message {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 50px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+      max-width: 400px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 20px;
+      margin-top: 20px;
+    }
+
+    #kirby {
+    width: 120px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+
+    #kirby:hover {
+      /* transform: scale(1.1); */
+      content: url('img/kirby2.png');
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Tela 1 -->
+  <div id="home" class="screen active">
+    <h1>Não clique no Kirby 👀</h1>
+    <div class="btn" onclick="goToMessage()"><img src="img/kirby1.png" id="kirby"></div>
+    <!-- <p>Clique no chapéu</p> -->
+  </div>
+
+  <!-- Tela 2 -->
+  <div id="message" class="screen">
+    <div class="card">
+      <h1>Parabéns, Manu! 🎓</h1>
+      <p>
+        Você conseguiu!! 💙<br><br>
+        Nem acredito que finalmente acabou esse inferno que chamamos de CTESP. <br>
+        (agora vem a licenciatura. dor.)<br>
+        <br>
+        Queria dizer que to muito orgulhosa de você e te desejo tudo de bom nessa nova etapa da sua vida.
+        Que saco eu nao pode ter visto você se formar pessoalmente, me travaram aqui vey. help. 
+        <br>
+        <br>
+        Anyways, mesmo não estando mais juntas na faculdade, cada minuto que passamos foi muito especial pra mim e eu vou guardar com muito carinho. 
+        Serio, so com você do meu lado pra eu não surta na aula do Sergio puta que pariu. <br>
+        Não vou falar mais muita coisa porque senão eu vou começar a chora AI MESMO que eu não termino de escrever saporra.<br>
+        <br>
+        To morrendo de saudades e espero que tudo de certo para a gente se ver de novo logo. Vai ficar pra proxima o nosso kart mas com carro de verdade dessa fez. <br>
+          T amo muito, 2bj.🎉
+        <br>
+        <br>
+         PS: espero que tenha gostado da fita digital, bem informático né? ksdfk <br>
+         PS2: A GENTE NÃO TEM FOTO JUNTAS<br> bota na lista de coisas pra fazermos juntas depois.
+      </p>
+
+      <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif">
+      <!-- <img src="https://media.giphy.com/media/3oz8xAFtqoOUUrsh7W/giphy.gif"> -->
+    </div>
+  </div>
+
+  <script>
+    function goToMessage() {
+      document.getElementById("home").classList.remove("active");
+      document.getElementById("message").classList.add("active");
+    }
+  </script>
+
+</body>
+</html>
